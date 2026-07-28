@@ -1,0 +1,6 @@
+"use client";
+import { Check, Phone } from "lucide-react";
+import { Button } from "@/components/ui/Button";
+import { PHONE, PHONE_LINK, WHATSAPP_LINK } from "@/constants/site";
+const TRUST = ["Premium UI/UX", "AI Automation", "Website Development", "Website Redesign"];
+export function Hero(){return <section id="home" className="hero"><div className="hero-glow"/><div className="hero-copy"><p className="eyebrow"><span/> RYZE DIGITAL</p><h1>BUILD BRANDS<br/>THAT <em>RISE.</em></h1><p className="lead">We craft premium websites, AI automation systems and digital experiences that help ambitious businesses grow faster.</p><div className="cta-row"><Button href="#contact">Let&apos;s Build Together</Button><Button href="#work" variant="ghost">View Our Work</Button></div><div className="hero-contact"><Phone size={15}/><a href={PHONE_LINK}>{PHONE}</a><a href={WHATSAPP_LINK} target="_blank">WhatsApp</a></div><div className="trust">{TRUST.map(item=><span key={item}><Check size={14}/>{item}</span>)}</div></div><div className="eagle" aria-label="Abstract eagle with a glowing blue eye"><div className="eagle-feather feather-a"/><div className="eagle-feather feather-b"/><div className="eagle-beak"/><div className="eagle-eye"><i/></div></div><p className="hero-index">01 — 06</p></section>}

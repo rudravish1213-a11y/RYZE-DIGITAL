@@ -1,0 +1,373 @@
+# 10 - WORK SHOWCASE
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Work Showcase section is the strongest proof of RYZE Digital's capabilities.
+
+Instead of simply displaying projects, present every project as a premium success story.
+
+The visitor should instantly understand the quality of work delivered.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Heading
+
+OUR WORK
+
+Small uppercase typography.
+
+Wide letter spacing.
+
+Thunder Blue accent.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Main Headline
+
+Crafted With
+Precision.
+Built To Perform.
+
+Large premium typography.
+
+White.
+
+Bold.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Description
+
+Every project is designed with strategy, creativity and modern technology.
+
+Our goal is to create digital experiences that generate trust, engagement and business growth.
+
+Keep this concise.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Portfolio Layout
+
+Display projects in alternating layouts.
+
+Project 01
+
+Image Left
+
+Content Right
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Project 02
+
+Content Left
+
+Image Right
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Project 03
+
+Image Left
+
+Content Right
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Continue this alternating pattern.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Project Card
+
+Each project should contain
+
+Project Image
+
+Project Name
+
+Industry
+
+Services Used
+
+Short Description
+
+Technology Stack
+
+Results
+
+Visit Project Button
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Example Projects
+
+Project
+
+Luxury Fashion Brand
+
+Industry
+
+Fashion
+
+Services
+
+UI/UX
+
+Development
+
+Branding
+
+Result
+
++180% User Engagement
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Project
+
+Healthcare Platform
+
+Industry
+
+Healthcare
+
+Services
+
+Website Development
+
+Automation
+
+Performance Optimization
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Project
+
+Real Estate Company
+
+Industry
+
+Real Estate
+
+Services
+
+Website Redesign
+
+SEO
+
+Lead Generation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Technology Tags
+
+Display small premium tags
+
+Next.js
+
+React
+
+TypeScript
+
+GSAP
+
+Three.js
+
+Tailwind CSS
+
+AI Automation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Image Style
+
+Rounded Corners
+
+24px
+
+Glass reflection
+
+Subtle shadow
+
+Hover zoom
+
+Very smooth
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hover Effect
+
+Image
+
+Zoom slightly
+
+Card
+
+Lift
+
+Border Glow
+
+Project Title
+
+Move upward
+
+CTA
+
+Fade in
+
+Everything smooth.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Case Study Button
+
+Button Text
+
+View Case Study
+
+Hover
+
+Thunder Blue Glow
+
+Click
+
+Open dedicated project page or modal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Live Preview Button
+
+Button Text
+
+Live Preview
+
+Open project in a new tab.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## GSAP Animation
+
+Reveal projects one by one.
+
+Fade
+
+↓
+
+Translate Up
+
+↓
+
+Scale
+
+↓
+
+Image Reveal
+
+↓
+
+CTA Reveal
+
+Delay each project slightly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Images should react slightly.
+
+Maximum movement
+
+6px
+
+Cards tilt subtly.
+
+Never exaggerate.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Background
+
+Pure Black
+
+Soft radial gradients
+
+Minimal particles
+
+Subtle blue light
+
+Never distract from the projects.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Bottom CTA
+
+Headline
+
+Have a Project in Mind?
+
+Description
+
+Let's build a premium digital experience that helps your business grow.
+
+Primary Button
+
+Start Your Project
+
+Scroll to Contact Section.
+
+Secondary Contact
+
+📞 +91 8808261644
+
+Click
+
+tel:+918808261644
+
+WhatsApp
+
+https://wa.me/918808261644
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Semantic HTML
+
+Keyboard Accessible Buttons
+
+ARIA Labels
+
+High Contrast
+
+Visible Focus States
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Lazy-load project images.
+
+Optimize animations.
+
+Maintain approximately 60 FPS.
+
+Avoid layout shifts.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+Visitors should finish this section thinking:
+
+"These people build premium products.
+
+I want them to build mine."
+
+The Work Showcase should naturally lead users toward the Contact section and increase conversion.

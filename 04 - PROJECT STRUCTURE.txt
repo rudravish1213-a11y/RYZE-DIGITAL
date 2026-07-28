@@ -1,0 +1,355 @@
+# 04 - PROJECT STRUCTURE
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Architecture Philosophy
+
+Build this project like a premium enterprise application.
+
+Every section must be modular.
+
+Every animation must be reusable.
+
+Every component should have only one responsibility.
+
+Never create large files.
+
+Never mix logic, styling and animation into one file.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Folder Structure
+
+Create the following structure.
+
+app/
+
+components/
+
+components/ui/
+
+components/layout/
+
+components/common/
+
+sections/
+
+hooks/
+
+lib/
+
+utils/
+
+styles/
+
+constants/
+
+types/
+
+data/
+
+animations/
+
+public/
+
+public/images/
+
+public/icons/
+
+public/models/
+
+public/fonts/
+
+public/videos/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Components
+
+Every section must have its own component.
+
+Example
+
+Loader.tsx
+
+Navbar.tsx
+
+Hero.tsx
+
+About.tsx
+
+Services.tsx
+
+Projects.tsx
+
+Process.tsx
+
+Testimonials.tsx
+
+Contact.tsx
+
+Footer.tsx
+
+WhatsAppButton.tsx
+
+CustomCursor.tsx
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Files
+
+Never place GSAP code inside UI components.
+
+Create dedicated animation files.
+
+Example
+
+animations/
+
+loaderAnimation.ts
+
+heroAnimation.ts
+
+navbarAnimation.ts
+
+servicesAnimation.ts
+
+cursorAnimation.ts
+
+pageTransition.ts
+
+scrollAnimation.ts
+
+Every animation should be reusable.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hooks
+
+Create reusable custom hooks.
+
+Example
+
+useCursor()
+
+useLenis()
+
+useScrollReveal()
+
+useWindowSize()
+
+useMousePosition()
+
+useMagnetic()
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Constants
+
+Store every constant separately.
+
+Example
+
+Navigation Links
+
+Services
+
+Animation Duration
+
+Breakpoints
+
+Theme Colors
+
+Typography Sizes
+
+Never hardcode values repeatedly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Data
+
+Store content separately.
+
+Example
+
+services.ts
+
+projects.ts
+
+testimonials.ts
+
+navigation.ts
+
+Do not hardcode text inside components.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Types
+
+Every interface should remain inside
+
+types/
+
+Create
+
+Service.ts
+
+Project.ts
+
+Navigation.ts
+
+Testimonial.ts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Styling
+
+Global styles
+
+styles/globals.css
+
+Tailwind configuration
+
+Typography
+
+Scrollbar
+
+Selection
+
+Cursor
+
+Background
+
+Everything should stay organized.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Icons
+
+Store all custom SVG icons inside
+
+public/icons/
+
+Use SVG whenever possible.
+
+Never use PNG for icons.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Images
+
+Only one supplied image
+
+/public/images/loader-eagle-eyes.png
+
+Everything else should be generated through code or SVG.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact Information
+
+Primary Brand
+
+RYZE Digital
+
+Primary Contact Number
+
++91 8808261644
+
+This number should be used for
+
+Click-to-call buttons
+
+WhatsApp button
+
+Contact section
+
+Footer
+
+Mobile navigation contact
+
+Use the following WhatsApp link format
+
+https://wa.me/918808261644
+
+Clicking the floating contact button must open this WhatsApp chat.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Naming Convention
+
+Components
+
+PascalCase
+
+Variables
+
+camelCase
+
+Constants
+
+UPPER_CASE
+
+Folders
+
+lowercase
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Responsive Breakpoints
+
+Mobile
+
+Tablet
+
+Laptop
+
+Desktop
+
+Ultra Wide
+
+Maintain consistent spacing on every screen.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Code Rules
+
+One component
+
+One responsibility.
+
+One animation
+
+One file.
+
+One hook
+
+One purpose.
+
+Never duplicate logic.
+
+Reuse wherever possible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Rule
+
+Before writing any section,
+
+Create the entire folder structure.
+
+Configure dependencies.
+
+Create reusable utilities.
+
+Create animation architecture.
+
+Then begin development.
+
+Never sacrifice maintainability for speed.
+
+The project must remain easy to update even after several months.

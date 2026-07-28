@@ -1,0 +1,241 @@
+# RYZE Digital
+
+## Project Vision
+
+RYZE Digital is not a normal agency website.
+
+It is a luxury digital experience.
+
+The purpose of this website is to immediately create trust, curiosity, authority and premium brand perception within the first few seconds.
+
+Every animation, interaction, transition and layout must feel handcrafted.
+
+This project should feel like an Awwwards winning experience instead of a traditional business website.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Philosophy
+
+RYZE Digital believes that brands should not only exist.
+
+They should Rise.
+
+Every design decision should represent
+
+• Confidence
+
+• Luxury
+
+• Technology
+
+• Simplicity
+
+• Intelligence
+
+Never make anything that feels cheap.
+
+Never make anything that feels generic.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Inspiration
+
+Take inspiration from
+
+• Cuberto
+
+• Active Theory
+
+• Apple
+
+• Porsche
+
+• Tesla
+
+Never copy any website.
+
+Create a completely original experience.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Website Goal
+
+When someone opens the website they should immediately think
+
+"This company is different."
+
+The first impression should create emotion before information.
+
+Visitors should enjoy scrolling.
+
+Every section should feel like discovering something new.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Color System
+
+ONLY use these colors.
+
+Background
+
+#000000
+
+Surface
+
+#0A0A0A
+
+Accent
+
+Thunder Blue
+
+#2563EB
+
+Text
+
+#F5F5F5
+
+No other colors.
+
+No purple.
+
+No green.
+
+No red.
+
+No orange.
+
+Thunder Blue must remain an accent color only.
+
+Approximately
+
+90% Black
+
+8% White
+
+2% Thunder Blue
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Typography
+
+Typography should become part of the design.
+
+Large headings.
+
+Luxury spacing.
+
+Minimal paragraphs.
+
+Readable.
+
+Elegant.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Design Rules
+
+The website must never feel
+
+❌ Gaming
+
+❌ Esports
+
+❌ Crypto
+
+❌ SaaS
+
+❌ Template
+
+The website should always feel
+
+✅ Luxury
+
+✅ Premium
+
+✅ Minimal
+
+✅ Interactive
+
+✅ Modern
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Loader
+
+The only external image used in the project is
+
+/public/images/loader-eagle-eyes.png
+
+This image must ONLY appear inside the Loader.
+
+Never reuse it anywhere else.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero
+
+Hero is the most important section.
+
+The hero should immediately communicate
+
+Power
+
+Technology
+
+Luxury
+
+Confidence
+
+Do not overload the hero.
+
+Less is more.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animations
+
+Animations should never exist just for decoration.
+
+Every animation must guide attention.
+
+Every interaction should feel intentional.
+
+Use smooth easing.
+
+Never use cheap effects.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Maintain 60 FPS.
+
+Lazy load wherever possible.
+
+Optimize every animation.
+
+Never sacrifice performance for visuals.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Development Principle
+
+Think first.
+
+Design second.
+
+Code third.
+
+Never rush.
+
+Quality is always more important than speed.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Goal
+
+The finished website should feel like one premium luxury experience from the first second to the last scroll.
+
+Every page should maintain one visual identity.
+
+Everything should look handcrafted.

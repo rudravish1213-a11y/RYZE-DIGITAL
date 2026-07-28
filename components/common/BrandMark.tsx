@@ -1,0 +1,1 @@
+export function BrandMark() { return <svg aria-hidden="true" viewBox="0 0 28 28" className="h-6 w-6 fill-none stroke-current" strokeWidth="1.7"><path d="M3 19.5C8.5 18.5 11 12 14 5c1.6 6.3 4.5 10.7 11 14.5-4.1-.7-7.2.2-11 3.5-3.7-3.3-6.8-4.2-11-3.5Z"/><path d="M10 16.5 14 12l4 4.5"/></svg>; }

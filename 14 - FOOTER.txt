@@ -1,0 +1,381 @@
+# 14 - FOOTER
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Footer is the final impression of the website.
+
+It should reinforce the RYZE Digital brand, make navigation easy, provide contact information and encourage one final conversion.
+
+It should feel elegant, minimal and premium.
+
+Never treat the footer as an afterthought.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Layout
+
+Desktop
+
+4 Column Layout
+
+Column 1
+
+Brand
+
+Column 2
+
+Quick Links
+
+Column 3
+
+Services
+
+Column 4
+
+Contact
+
+Responsive
+
+Desktop → 4 Columns
+
+Tablet → 2 Columns
+
+Mobile → Single Column
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Column
+
+Display
+
+Minimal Eagle Logo
+
+↓
+
+RYZE Digital
+
+↓
+
+Tagline
+
+"We Build Brands That Rise."
+
+↓
+
+Short Description
+
+We create premium websites, AI automation systems and modern digital experiences for ambitious businesses.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Quick Links
+
+Home
+
+About
+
+Services
+
+Work
+
+Process
+
+Testimonials
+
+Contact
+
+Each link should smoothly scroll to its section.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Services
+
+AI Automation
+
+Website Design
+
+Website Development
+
+Website Redesign
+
+Future Services should be easy to add without modifying the layout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact
+
+Phone
+
++91 8808261644
+
+Click
+
+tel:+918808261644
+
+WhatsApp
+
+https://wa.me/918808261644
+
+Email
+
+hello@ryzedigital.in
+
+Location
+
+Mumbai, Maharashtra, India
+
+Business Hours
+
+Monday – Saturday
+
+10:00 AM – 7:00 PM
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Social Media
+
+Prepare placeholders for
+
+LinkedIn
+
+Instagram
+
+X (Twitter)
+
+Facebook
+
+GitHub
+
+Behance
+
+Dribbble
+
+Icons should use Lucide React.
+
+Keep URLs configurable from a constants file.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Newsletter
+
+Headline
+
+Stay Updated
+
+Description
+
+Receive occasional updates about design, AI automation and digital innovation.
+
+Field
+
+Email Address
+
+Button
+
+Subscribe
+
+Keep backend integration ready.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Footer CTA
+
+Headline
+
+Ready To Elevate Your Brand?
+
+Primary Button
+
+Let's Talk
+
+Scroll to Contact Section
+
+Secondary Button
+
+WhatsApp Us
+
+Open
+
+https://wa.me/918808261644
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Back To Top
+
+Display a floating circular button.
+
+Show only after scrolling.
+
+Click
+
+Smooth scroll to the Hero section.
+
+Hover
+
+Blue glow
+
+Rotate arrow slightly
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Divider
+
+Use a thin divider
+
+rgba(255,255,255,0.08)
+
+Large spacing above and below.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Bottom Bar
+
+Left
+
+© 2026 RYZE Digital.
+
+All Rights Reserved.
+
+Right
+
+Privacy Policy
+
+Terms & Conditions
+
+Cookies Policy
+
+These links should be easy to replace with actual pages later.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Design
+
+Background
+
+#000000
+
+Surface
+
+#0A0A0A
+
+Text
+
+#F5F5F5
+
+Accent
+
+#2563EB
+
+Rounded Cards
+
+20px
+
+Thin Borders
+
+Soft Shadows
+
+Subtle Glass Effect
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hover Effects
+
+Links
+
+Blue underline animation.
+
+Buttons
+
+Glow
+
+Scale
+
+Magnetic interaction.
+
+Icons
+
+Rotate slightly.
+
+Cards
+
+Lift subtly.
+
+Everything should feel smooth and premium.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## GSAP Animation
+
+Reveal footer on scroll.
+
+Sequence
+
+Fade
+
+↓
+
+Translate Up
+
+↓
+
+Brand
+
+↓
+
+Links
+
+↓
+
+Services
+
+↓
+
+Contact
+
+↓
+
+Newsletter
+
+↓
+
+Bottom Bar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Semantic HTML
+
+Keyboard Navigation
+
+ARIA Labels
+
+Visible Focus States
+
+High Contrast
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Lazy load non-critical elements.
+
+Optimize all animations.
+
+Maintain approximately 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+The visitor should leave the website remembering one thing:
+
+RYZE Digital is a premium digital agency that values quality, innovation and long-term partnerships.
+
+The footer should end the experience with confidence and elegance.

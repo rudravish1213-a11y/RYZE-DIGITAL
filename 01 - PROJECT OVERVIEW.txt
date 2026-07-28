@@ -1,0 +1,313 @@
+# 01 - PROJECT OVERVIEW
+
+Project Name
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Vision
+
+This project is not a traditional agency website.
+
+It is a premium digital experience designed to make visitors stop, observe and remember the brand.
+
+The experience should feel emotional before informational.
+
+Every interaction should communicate confidence.
+
+Every section should feel intentional.
+
+Nothing should look generic.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## User Journey
+
+The visitor should experience the website in this exact order.
+
+1.
+
+Black Screen
+
+↓
+
+2.
+
+Loader
+
+↓
+
+3.
+
+Eyes Blink
+
+↓
+
+4.
+
+Loading Progress
+
+↓
+
+5.
+
+Hero Reveal
+
+↓
+
+6.
+
+Explore Website
+
+↓
+
+7.
+
+Become Interested
+
+↓
+
+8.
+
+Contact RYZE
+
+The experience should feel like watching a luxury product launch instead of browsing a normal website.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## First Impression
+
+The first five seconds decide everything.
+
+The visitor should immediately feel
+
+Luxury
+
+Technology
+
+Trust
+
+Innovation
+
+Confidence
+
+The visitor should never think
+
+"This looks like a template."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Personality
+
+RYZE Digital is
+
+Bold
+
+Minimal
+
+Confident
+
+Modern
+
+Premium
+
+Luxury
+
+Technology Driven
+
+Creative
+
+Fast
+
+Reliable
+
+Never playful.
+
+Never childish.
+
+Never flashy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Emotional Direction
+
+Every page should create emotion.
+
+Emotion before information.
+
+Curiosity before explanation.
+
+Confidence before conversion.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Design Language
+
+Everything should feel clean.
+
+Large spacing.
+
+Minimal colors.
+
+Smooth transitions.
+
+Large typography.
+
+Luxury composition.
+
+Beautiful alignment.
+
+No clutter.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Navigation Experience
+
+The navigation should never distract.
+
+It should always remain elegant.
+
+Small animations.
+
+Soft blur.
+
+Premium glass.
+
+Smooth shrinking while scrolling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Scroll Experience
+
+Scrolling should feel effortless.
+
+No lag.
+
+No jumping.
+
+No cheap animations.
+
+Every reveal should feel cinematic.
+
+Every section should transition naturally.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Experience
+
+Mouse movement should influence the website.
+
+Not aggressively.
+
+Only subtle.
+
+Hover effects should feel luxurious.
+
+Cursor should feel alive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Motion Philosophy
+
+Animation should guide attention.
+
+Never animate simply because it looks cool.
+
+Every movement should have a purpose.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Philosophy
+
+The Hero is the most important section of the website.
+
+It should communicate everything without saying too much.
+
+Huge typography.
+
+Minimal description.
+
+Powerful visual.
+
+Luxury interaction.
+
+Visitors should instantly understand that this company builds premium digital experiences.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Content Philosophy
+
+Less text.
+
+More emotion.
+
+Short paragraphs.
+
+Powerful headlines.
+
+Easy reading.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Services Philosophy
+
+Never display boring service cards.
+
+Every service should feel like revealing a luxury feature.
+
+The animation should be part of the storytelling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact Philosophy
+
+The contact section should never feel like a form.
+
+It should feel like an invitation to build something extraordinary.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance Philosophy
+
+Luxury does not mean heavy.
+
+The website must remain smooth.
+
+Maintain approximately 60 FPS.
+
+Optimize every animation.
+
+Lazy load wherever possible.
+
+Use dynamic imports.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Code Philosophy
+
+Write clean code.
+
+Write reusable code.
+
+Write scalable code.
+
+Separate every component.
+
+Separate every animation.
+
+Separate every utility.
+
+Never create unnecessary complexity.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Objective
+
+Create a website that visitors remember.
+
+Create a website that feels handcrafted.
+
+Create a website that represents the future of premium digital agencies.
+
+The final experience should be capable of competing with the best agency websites in the world while maintaining its own original identity.

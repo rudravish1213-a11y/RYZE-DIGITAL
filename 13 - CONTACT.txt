@@ -1,0 +1,395 @@
+# 13 - CONTACT
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Contact section is the final conversion point.
+
+Everything should encourage visitors to start a conversation with confidence.
+
+The design should feel premium, simple and trustworthy.
+
+Visitors should never feel overwhelmed.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Heading
+
+CONTACT
+
+Small uppercase typography.
+
+Wide letter spacing.
+
+Thunder Blue accent.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Main Headline
+
+Let's Build
+Something
+Extraordinary.
+
+Large premium typography.
+
+Bold.
+
+White.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Description
+
+Whether you're launching a new business, redesigning your website or automating your workflow with AI, RYZE Digital is ready to help.
+
+Let's create something that makes your brand rise above the competition.
+
+Maximum width
+
+700px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Layout
+
+Desktop
+
+Left Side
+
+Company Information
+
+↓
+
+Contact Details
+
+↓
+
+Quick Action Buttons
+
+Right Side
+
+Premium Glass Contact Form
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact Information
+
+Company
+
+RYZE Digital
+
+Phone
+
++91 8808261644
+
+Click
+
+tel:+918808261644
+
+WhatsApp
+
+https://wa.me/918808261644
+
+Email
+
+hello@ryzedigital.in
+
+(Currently use placeholder. Easy to replace later.)
+
+Business Hours
+
+Monday – Saturday
+
+10:00 AM – 7:00 PM
+
+Location
+
+Mumbai, Maharashtra, India
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact Form
+
+Fields
+
+Full Name
+
+Business Name
+
+Email Address
+
+Phone Number
+
+Service Required
+
+Project Budget
+
+Project Description
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Service Dropdown
+
+Website Design
+
+Website Development
+
+Website Redesign
+
+AI Automation
+
+Custom Solution
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Budget Dropdown
+
+₹25,000+
+
+₹50,000+
+
+₹1,00,000+
+
+₹2,00,000+
+
+Let's Discuss
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Form Design
+
+Premium Glass Card
+
+Background
+
+rgba(10,10,10,0.45)
+
+Backdrop Blur
+
+Border
+
+1px rgba(255,255,255,0.08)
+
+Radius
+
+24px
+
+Large Padding
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Input Fields
+
+Rounded
+
+16px
+
+Dark Background
+
+White Text
+
+Blue Border On Focus
+
+Smooth Animation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Validation
+
+Validate
+
+Required Fields
+
+Email Format
+
+Phone Number
+
+Empty Inputs
+
+Show elegant inline validation.
+
+Never use browser default alerts.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Submit Button
+
+Text
+
+Start Your Project
+
+Background
+
+Thunder Blue
+
+#2563EB
+
+Hover
+
+Glow
+
+Scale
+
+Magnetic Effect
+
+Loading Animation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Success State
+
+After successful submission
+
+Show
+
+✓ Message Sent Successfully
+
+Thank you for contacting RYZE Digital.
+
+We'll get back to you as soon as possible.
+
+Display a premium success animation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Quick Contact Buttons
+
+Display three buttons.
+
+Call Now
+
+↓
+
+WhatsApp
+
+↓
+
+Email
+
+Each button should have premium hover animations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## WhatsApp Integration
+
+Floating Button
+
+Bottom Right
+
+Click
+
+Open
+
+https://wa.me/918808261644
+
+Prefill Message
+
+Hello RYZE Digital,
+
+I visited your website and I'm interested in discussing my project.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Google Maps
+
+Display an elegant dark themed map placeholder.
+
+Keep architecture ready for Google Maps API.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## GSAP Animation
+
+Section enters
+
+↓
+
+Heading fades
+
+↓
+
+Contact Info appears
+
+↓
+
+Form slides upward
+
+↓
+
+Buttons reveal
+
+↓
+
+Hover interactions activate
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Semantic HTML
+
+ARIA Labels
+
+Keyboard Navigation
+
+Visible Focus States
+
+High Contrast
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Lazy-load map.
+
+Optimize animations.
+
+Maintain approximately 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Security
+
+Prepare the form for backend integration.
+
+Keep API endpoints configurable.
+
+Do not expose sensitive keys.
+
+Include spam protection architecture.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+The visitor should feel
+
+"Contacting RYZE Digital is simple, professional and worth it."
+
+The section should maximize trust and encourage visitors to take action.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Future Ready
+
+Structure the form so it can later integrate with
+
+Resend
+
+EmailJS
+
+Formspree
+
+Node.js API
+
+Supabase
+
+Firebase
+
+without changing the UI.

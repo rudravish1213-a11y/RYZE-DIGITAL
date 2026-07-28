@@ -1,0 +1,303 @@
+# 09 - SERVICES
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Services section should not feel like a normal list of services.
+
+Every service should feel like a premium capability.
+
+Visitors should immediately understand that RYZE Digital delivers high-end digital solutions.
+
+The design should be immersive, clean and interactive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Heading
+
+SERVICES
+
+Small uppercase typography.
+
+Wide letter spacing.
+
+Thunder Blue accent.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Main Headline
+
+Premium Digital
+Solutions That
+Drive Growth.
+
+Large bold typography.
+
+Maximum readability.
+
+White text.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Description
+
+We combine strategy, design, development and AI automation to create modern digital experiences that help businesses grow faster and stand out from the competition.
+
+Maximum width
+
+700px
+
+Keep the copy concise.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Services
+
+Display the following services.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### AI Automation
+
+Build intelligent AI systems that automate repetitive tasks, improve customer experience and save business time.
+
+Suggested Features
+
+• AI Chatbots
+
+• WhatsApp Automation
+
+• AI Voice Agents
+
+• Workflow Automation
+
+• CRM Automation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### Website Design
+
+Premium UI/UX focused websites designed to impress visitors and increase conversions.
+
+Suggested Features
+
+• Modern UI
+
+• Responsive Design
+
+• Premium Animations
+
+• Conversion Focused
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### Website Development
+
+Fast, scalable and secure websites built using modern technologies.
+
+Suggested Features
+
+• Next.js
+
+• React
+
+• TypeScript
+
+• SEO Ready
+
+• Performance Optimized
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### Website Redesign
+
+Transform outdated websites into modern premium digital experiences.
+
+Suggested Features
+
+• UX Improvement
+
+• Better Speed
+
+• Better Design
+
+• Better Conversions
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Card Design
+
+Each service should appear inside a premium card.
+
+Background
+
+#0A0A0A
+
+Border
+
+1px rgba(255,255,255,0.08)
+
+Radius
+
+24px
+
+Padding
+
+Generous spacing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hover Interaction
+
+On hover
+
+Card lifts slightly.
+
+Border becomes Thunder Blue.
+
+Soft blue glow appears.
+
+Icon rotates slightly.
+
+Title shifts upward.
+
+CTA fades in.
+
+Everything should remain smooth.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Icons
+
+Use minimal Lucide React icons.
+
+Never use colorful icons.
+
+White by default.
+
+Blue only on hover.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## GSAP Animation
+
+Cards reveal one after another.
+
+Sequence
+
+Fade
+
+↓
+
+Translate Up
+
+↓
+
+Scale
+
+↓
+
+Glow
+
+Delay each card by approximately 0.15 seconds.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Cards tilt slightly.
+
+Maximum
+
+5°
+
+Magnetic hover effect.
+
+Smooth easing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## CTA
+
+Bottom of the section.
+
+Headline
+
+Ready to Build Something Incredible?
+
+Primary Button
+
+Start Your Project
+
+Scroll to Contact section.
+
+Secondary
+
+📞 +91 8808261644
+
+Click-to-call
+
+tel:+918808261644
+
+WhatsApp
+
+https://wa.me/918808261644
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Responsive Design
+
+Desktop
+
+2 × 2 premium grid.
+
+Tablet
+
+2 columns.
+
+Mobile
+
+Single column.
+
+Maintain generous spacing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Semantic HTML.
+
+ARIA labels.
+
+Keyboard navigation.
+
+Visible focus states.
+
+High color contrast.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Lazy load animations.
+
+Optimize hover effects.
+
+Maintain approximately 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+Visitors should feel:
+
+"RYZE Digital doesn't just build websites.
+
+They build premium digital experiences that help businesses grow."
+
+This section should naturally encourage users to continue toward the Work Showcase and Contact sections.

@@ -1,0 +1,379 @@
+# 02 - TECH STACK
+
+Project Name
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Development Philosophy
+
+Build this project like a premium enterprise application.
+
+Never build it like a normal portfolio.
+
+Never use shortcuts.
+
+Every file must have a purpose.
+
+Everything must be modular.
+
+Everything must be reusable.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Framework
+
+Use
+
+Next.js (Latest Stable Version)
+
+Use
+
+App Router
+
+Do NOT use Pages Router.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Language
+
+Use
+
+TypeScript
+
+Never use plain JavaScript.
+
+Every component should be strongly typed.
+
+Use interfaces.
+
+Use proper types.
+
+Avoid "any".
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Styling
+
+Use
+
+Tailwind CSS
+
+Do NOT use Bootstrap.
+
+Do NOT use Material UI.
+
+Do NOT use Chakra UI.
+
+Only Tailwind.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Library
+
+Use GSAP as the primary animation engine.
+
+Use
+
+GSAP
+
+ScrollTrigger
+
+SplitText
+
+MotionPath (if needed)
+
+TextPlugin (if needed)
+
+Use GSAP for
+
+Hero animation
+
+Loader
+
+Scroll animation
+
+Section reveal
+
+Text reveal
+
+Mouse interaction
+
+Page transition
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 3D Library
+
+Use
+
+Three.js
+
+React Three Fiber
+
+Drei
+
+Only where necessary.
+
+Never overload the website with unnecessary 3D.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Smooth Scroll
+
+Use
+
+Lenis
+
+Integrate GSAP ScrollTrigger with Lenis properly.
+
+Scrolling must remain smooth across the entire website.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Icons
+
+Use
+
+Lucide React
+
+Use React Icons only if Lucide does not provide a required icon.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Fonts
+
+Primary Font
+
+Geist
+
+Secondary Font
+
+Neue Montreal (or similar modern sans-serif if licensing is unavailable)
+
+Use modern premium typography.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Images
+
+Only external image allowed
+
+/public/images/loader-eagle-eyes.png
+
+Everything else should be
+
+SVG
+
+Canvas
+
+Three.js
+
+CSS
+
+Gradients
+
+Procedural effects
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Project Structure
+
+Create
+
+app/
+
+components/
+
+sections/
+
+hooks/
+
+lib/
+
+utils/
+
+styles/
+
+constants/
+
+types/
+
+data/
+
+public/
+
+public/images/
+
+public/icons/
+
+public/models/
+
+public/fonts/
+
+Every section inside
+
+sections/
+
+Every reusable component inside
+
+components/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Naming Convention
+
+Use
+
+PascalCase
+
+For Components
+
+Example
+
+Hero.tsx
+
+Navbar.tsx
+
+Loader.tsx
+
+ServiceSection.tsx
+
+Use
+
+camelCase
+
+For variables
+
+Use
+
+UPPER_CASE
+
+For constants
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## State Management
+
+Use
+
+React Hooks
+
+Context API only if necessary.
+
+Avoid unnecessary global state.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Maintain approximately 60 FPS.
+
+Use
+
+Dynamic Import
+
+Lazy Loading
+
+Image Optimization
+
+Memoization where useful
+
+Avoid unnecessary re-renders.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## SEO
+
+Use
+
+Metadata API
+
+Dynamic Metadata
+
+Open Graph
+
+Twitter Cards
+
+Structured Data (Schema.org)
+
+Semantic HTML
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Keyboard Navigation
+
+Proper aria-labels
+
+Alt Text
+
+Focus States
+
+Color Contrast
+
+Semantic Elements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Responsive Design
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+No horizontal scrolling.
+
+No broken layouts.
+
+Maintain premium spacing on every screen.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Code Quality
+
+Never create huge files.
+
+One component = one responsibility.
+
+Separate
+
+Animation
+
+Logic
+
+UI
+
+Constants
+
+Utilities
+
+Everything should remain maintainable.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Requirement
+
+Before writing any code,
+
+First create the complete folder structure.
+
+Then configure the project.
+
+Then install dependencies.
+
+Then build reusable components.
+
+Then begin creating sections.
+
+Never rush into coding.
+
+Architecture comes first.
+
+Quality comes before speed.

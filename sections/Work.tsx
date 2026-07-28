@@ -1,0 +1,5 @@
+"use client";
+import { ArrowUpRight } from "lucide-react";
+import { PROJECTS } from "@/data/content";
+import { useReveal } from "@/hooks/useReveal";
+export function Work(){const ref=useReveal<HTMLElement>();return <section id="work" ref={ref} className="section work"><p data-reveal className="eyebrow">OUR WORK</p><h2 data-reveal>Crafted With<br/><em>Precision.</em> Built To Perform.</h2><p data-reveal className="lead section-lead">Every project is designed with strategy, creativity and modern technology to generate trust, engagement and business growth.</p><div className="projects">{PROJECTS.map((project,i)=><article data-reveal className={`project ${i%2?"reverse":""}`} key={project.name}><div className={`project-art bg-gradient-to-br ${project.accent}`}><span>{String(i+1).padStart(2,"0")}</span><div className="art-orbit"/><div className="art-panel"/></div><div className="project-copy"><p className="eyebrow">{project.industry}</p><h3>{project.name}</h3><p>{project.services}</p><strong>{project.result}</strong><div><a href="#contact">View Case Study <ArrowUpRight size={15}/></a><a href="#contact">Live Preview</a></div></div></article>)}</div></section>}

@@ -1,0 +1,395 @@
+# 07 - HERO
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Hero section is the most important part of the website.
+
+It must immediately communicate that RYZE Digital creates world-class digital experiences.
+
+The visitor should stop scrolling.
+
+The Hero must feel cinematic, premium, futuristic and unforgettable.
+
+It should create curiosity before explaining anything.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## First Impression
+
+Within the first 3 seconds, the visitor should feel:
+
+• Luxury
+• Trust
+• Innovation
+• Precision
+• Confidence
+• Premium Craftsmanship
+
+Never let the Hero feel like a template.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Layout
+
+Desktop Layout
+
+LEFT SIDE
+
+• Small premium label
+• Massive headline
+• Short description
+• Two CTA buttons
+• Trust indicators
+
+RIGHT SIDE
+
+• Procedurally generated Half Eagle Face
+• One glowing electric-blue eye
+• Subtle breathing animation
+• Mouse-reactive movement
+• Soft atmospheric lighting
+
+The eagle should occupy approximately 45% of the hero width.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Headline
+
+Main Heading
+
+BUILD BRANDS
+
+THAT
+
+RISE.
+
+Use large typography.
+
+Responsive Sizes
+
+Desktop
+140px
+
+Laptop
+110px
+
+Tablet
+80px
+
+Mobile
+52px
+
+Font Weight
+
+900
+
+Line Height
+
+0.9
+
+Letter Spacing
+
+Slightly Tight
+
+Color
+
+#F5F5F5
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Subtitle
+
+We craft premium websites, AI automation systems and digital experiences that help ambitious businesses grow faster.
+
+Maximum width
+
+580px
+
+Keep it concise.
+
+Never exceed 3 lines on desktop.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Top Label
+
+Above the heading display
+
+● RYZE DIGITAL
+
+The blue dot should use
+
+#2563EB
+
+Small uppercase typography.
+
+Wide letter spacing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Primary CTA
+
+Text
+
+Let's Build Together
+
+Background
+
+Thunder Blue
+
+#2563EB
+
+Hover
+
+Glow
+
+Scale
+
+Magnetic effect
+
+Click
+
+Scroll smoothly to Contact Section.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Secondary CTA
+
+Text
+
+View Our Work
+
+Transparent Background
+
+White Border
+
+Hover
+
+Glass effect
+
+Scroll to Work Section.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact Information
+
+Display below CTA buttons
+
+📞 +91 8808261644
+
+Clicking the number should trigger
+
+tel:+918808261644
+
+Also provide a small WhatsApp shortcut
+
+https://wa.me/918808261644
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Trust Indicators
+
+Below CTA buttons display
+
+✓ Premium UI/UX
+
+✓ AI Automation
+
+✓ Website Development
+
+✓ Website Redesign
+
+Use subtle icons.
+
+Minimal style.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Eagle
+
+Do NOT use another image.
+
+Create the eagle procedurally using
+
+Three.js
+
+React Three Fiber
+
+SVG masking
+
+CSS gradients
+
+Noise
+
+Lighting
+
+The eagle should emerge from darkness.
+
+Only the right half of the face should be visible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Eagle Eye
+
+Only one eye should be visible.
+
+Eye Color
+
+#2563EB
+
+Soft breathing glow.
+
+Occasionally pulse.
+
+Never blink continuously.
+
+Glow must remain subtle.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Move mouse
+
+↓
+
+Hero lighting shifts slightly.
+
+↓
+
+Eagle moves
+
+Maximum 8px.
+
+↓
+
+Headline gains subtle parallax.
+
+↓
+
+Background lighting reacts.
+
+Everything must remain elegant.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Background
+
+Create procedurally.
+
+No image backgrounds.
+
+Use
+
+• Radial gradients
+• Soft blue volumetric light
+• Very subtle floating particles
+• Fine film grain
+• Ambient depth
+• Soft vignette
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Entrance Animation
+
+Immediately after Loader
+
+Sequence
+
+Hero fades in
+
+↓
+
+Headline reveals line by line
+
+↓
+
+Eagle appears from darkness
+
+↓
+
+Buttons fade upward
+
+↓
+
+Trust indicators appear
+
+↓
+
+Mouse interactions activate
+
+Use GSAP Timeline.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Scroll Behaviour
+
+As the user scrolls
+
+• Headline shifts upward slightly
+• Eagle scales down gently
+• Background lighting fades
+• Hero content transitions naturally into the About section
+
+No abrupt movement.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Maintain approximately 60 FPS.
+
+Lazy-load heavy assets.
+
+Optimize Three.js rendering.
+
+Pause unnecessary animations when the tab is inactive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Proper heading hierarchy.
+
+Keyboard-accessible buttons.
+
+Visible focus states.
+
+High color contrast.
+
+Semantic HTML.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+The Hero should feel like the opening shot of a premium sci-fi film.
+
+Visitors should immediately think:
+
+"This agency is different."
+
+They should feel compelled to continue scrolling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Rule
+
+If any design choice makes the Hero busier,
+remove it.
+
+Always choose
+
+Cleaner
+
+More Elegant
+
+More Premium
+
+Less but Better.

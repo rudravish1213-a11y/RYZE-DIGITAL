@@ -1,0 +1,453 @@
+# 15 - ANIMATIONS
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+Animations should never exist only for visual effects.
+
+Every animation must improve the user experience.
+
+Every movement should feel intentional.
+
+The entire website should feel cinematic, smooth and premium.
+
+Visitors should feel they are interacting with a luxury digital product.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Philosophy
+
+Every animation should be
+
+Smooth
+
+Elegant
+
+Minimal
+
+Natural
+
+Luxury
+
+Never
+
+Flashy
+
+Overdone
+
+Cartoonish
+
+Gaming Style
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Primary Animation Engine
+
+Use
+
+GSAP
+
+Plugins
+
+ScrollTrigger
+
+SplitText
+
+CustomEase
+
+Observer
+
+Use CSS transitions only for tiny hover effects.
+
+Never use CSS keyframes for complex sequences.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Smooth Scroll
+
+Use
+
+Lenis
+
+Synchronize Lenis with GSAP ScrollTrigger.
+
+Scrolling should remain buttery smooth.
+
+No scroll jumps.
+
+No jitter.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Loader Timeline
+
+Create one master GSAP timeline.
+
+Sequence
+
+Black Screen
+
+↓
+
+Loader Eyes Fade In
+
+↓
+
+Glow Pulse
+
+↓
+
+Loading Percentage
+
+↓
+
+Eye Blink
+
+↓
+
+Final Glow
+
+↓
+
+Fade Out
+
+↓
+
+Hero Reveal
+
+Everything controlled using a single timeline.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Timeline
+
+Reveal order
+
+Background
+
+↓
+
+Headline
+
+↓
+
+Subtitle
+
+↓
+
+Buttons
+
+↓
+
+Trust Indicators
+
+↓
+
+Half Eagle
+
+↓
+
+Mouse Interaction Enabled
+
+Never reveal everything at once.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Reveal
+
+Each section should animate only once.
+
+Animation
+
+Opacity
+
+0 → 1
+
+Y
+
+80px → 0px
+
+Duration
+
+0.8 Seconds
+
+Ease
+
+Power4.out
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Text Reveal
+
+Use SplitText.
+
+Reveal
+
+Word by Word
+
+or
+
+Line by Line
+
+Never reveal character by character.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Card Animation
+
+Fade
+
+↓
+
+Translate Up
+
+↓
+
+Scale
+
+↓
+
+Border Glow
+
+↓
+
+Mouse Interaction
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Button Animation
+
+Hover
+
+Scale
+
+1 → 1.05
+
+Glow
+
+Magnetic Effect
+
+Smooth easing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Navbar Animation
+
+Initial
+
+Transparent
+
+↓
+
+Glass
+
+↓
+
+Shrink
+
+↓
+
+Blur
+
+↓
+
+Sticky
+
+Use GSAP.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Cursor Animation
+
+Replace default cursor.
+
+Create Eagle Wing cursor.
+
+Movement
+
+Spring Physics
+
+Very smooth.
+
+Hover
+
+Expand slightly.
+
+Blue glow.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Magnetic Elements
+
+Apply to
+
+Buttons
+
+Cards
+
+Navigation
+
+Movement
+
+Maximum
+
+10px
+
+Never excessive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Parallax
+
+Apply to
+
+Hero
+
+Background
+
+Eagle
+
+Cards
+
+Movement
+
+Maximum
+
+8px
+
+Subtle only.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## ScrollTrigger Rules
+
+Trigger animations
+
+Only when visible.
+
+Never animate offscreen elements unnecessarily.
+
+Destroy unused triggers.
+
+Optimize memory.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Page Transition
+
+Future-ready architecture.
+
+Fade Out
+
+↓
+
+Dark Overlay
+
+↓
+
+Fade In
+
+Smooth.
+
+Minimal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hover Philosophy
+
+Hover effects should communicate interactivity.
+
+Never distract.
+
+Everything should feel responsive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Timing
+
+Hover
+
+0.2s
+
+Cards
+
+0.5s
+
+Sections
+
+0.8s
+
+Hero
+
+1.2s
+
+Loader
+
+5–6 Seconds
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Maintain
+
+60 FPS
+
+Use requestAnimationFrame.
+
+Optimize GSAP timelines.
+
+Pause animations when browser tab is inactive.
+
+Reduce expensive repaints.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Reduced Motion
+
+Respect
+
+prefers-reduced-motion
+
+Provide simplified animations for users who prefer reduced motion.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Coding Standards
+
+Every major animation should have its own file.
+
+Example
+
+animations/
+
+loaderAnimation.ts
+
+heroAnimation.ts
+
+navbarAnimation.ts
+
+sectionReveal.ts
+
+cursorAnimation.ts
+
+magnetic.ts
+
+Never mix animation logic directly into components.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Rule
+
+The visitor should never consciously notice the animations.
+
+They should only notice how premium and effortless the experience feels.
+
+Every motion should support the brand.
+
+Never animate for the sake of animation.

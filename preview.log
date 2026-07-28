@@ -1,0 +1,39 @@
+
+> ryze-digital@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.106:3000
+
+ ✓ Starting...
+ ✓ Ready in 1600ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4s (644 modules)
+ GET / 200 in 4551ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1184ms (649 modules)
+ GET / 404 in 1565ms
+ GET / 200 in 449ms
+ GET / 200 in 150ms
+ GET / 200 in 119ms
+ ✓ Compiled in 483ms (644 modules)
+ ✓ Compiled in 273ms (280 modules)
+ ✓ Compiled in 281ms (644 modules)
+ GET / 200 in 1074ms
+ ✓ Compiled in 2.3s (644 modules)
+ ✓ Compiled in 863ms (644 modules)
+ ✓ Compiled in 2.2s (651 modules)
+ ✓ Compiled in 1491ms (665 modules)
+ ⨯ ./app/layout.tsx:3:1
+Module not found: Can't resolve '../styles/loader.css'
+  1 | import type { Metadata } from "next";
+  2 | import "../styles/globals.css";
+> 3 | import "../styles/loader.css";
+    | ^
+  4 |
+  5 | export const metadata: Metadata = { title: "RYZE Digital | Build brands that rise", description: "Premium digital experiences, websites and AI automation for ambitious businesses.", icons: { icon: "/icon.svg" }, openGraph: { title: "RYZE Digital", description: "Build brands that rise." } };
+  6 | export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en"><body>{children}</body></html>; }
+
+https://nextjs.org/docs/messages/module-not-found
+ ✓ Compiled in 335ms (668 modules)

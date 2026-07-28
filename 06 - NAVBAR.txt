@@ -1,0 +1,377 @@
+# 06 - NAVBAR
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The Navbar is not just navigation.
+
+It is the premium identity of RYZE Digital.
+
+It should always feel clean, expensive and futuristic.
+
+Visitors should immediately notice the brand.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Position
+
+Top Center
+
+Floating
+
+Always Visible
+
+Sticky
+
+Smooth Hide/Reveal while scrolling
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Layout
+
+-------------------------------------------------
+
+🦅  RYZE Digital
+
+Home
+
+About
+
+Services
+
+Work
+
+Process
+
+Contact
+
+LET'S TALK
+
+-------------------------------------------------
+
+Everything perfectly aligned.
+
+Balanced spacing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Background
+
+Floating Glass
+
+Backdrop Blur
+
+Background
+
+rgba(10,10,10,0.45)
+
+Border
+
+1px solid rgba(255,255,255,0.08)
+
+Soft shadow.
+
+Premium reflection.
+
+Rounded Corners
+
+999px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Logo
+
+Before the word
+
+RYZE
+
+Display
+
+Minimal Eagle Logo
+
+NOT gaming.
+
+NOT mascot.
+
+NOT cartoon.
+
+Minimal.
+
+Luxury.
+
+Simple.
+
+Modern.
+
+Flat SVG.
+
+Very clean.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Name
+
+RYZE Digital
+
+Font Weight
+
+700
+
+Color
+
+#F5F5F5
+
+Letter spacing
+
+Small
+
+Elegant.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Navigation Links
+
+Home
+
+About
+
+Services
+
+Work
+
+Process
+
+Contact
+
+Font
+
+Medium
+
+Minimal
+
+Large spacing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hover Effect
+
+When mouse enters
+
+Text becomes
+
+Thunder Blue
+
+Underline grows smoothly.
+
+Very subtle.
+
+Never flashy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Active Link
+
+Current section
+
+Thunder Blue
+
+Small glowing indicator.
+
+Very elegant.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Scroll Behaviour
+
+Page Top
+
+Navbar Height
+
+80px
+
+After scrolling
+
+Navbar Height
+
+64px
+
+Everything smoothly scales down.
+
+Do NOT jump.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Glass Effect
+
+Use
+
+Backdrop Blur
+
+Soft Reflection
+
+Thin Border
+
+Tiny Noise
+
+Everything subtle.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## LET'S TALK Button
+
+Right Side
+
+Rounded
+
+Large
+
+Premium
+
+Background
+
+Thunder Blue
+
+Text
+
+White
+
+Hover
+
+Glow
+
+Scale 1.05
+
+Magnetic Effect
+
+Mouse Attraction
+
+Click
+
+Scroll to Contact Section
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mobile Navigation
+
+Replace menu links with
+
+Hamburger Icon
+
+Click
+
+Full Screen Navigation
+
+Background
+
+Black
+
+Menu Items
+
+Large
+
+Centered
+
+Smooth Reveal
+
+GSAP Timeline
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mobile Menu Animation
+
+Open
+
+Fade
+
+↓
+
+Blur
+
+↓
+
+Scale
+
+↓
+
+Reveal Menu
+
+Close
+
+Reverse Animation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Navbar reacts very slightly.
+
+Mouse movement
+
+Maximum
+
+3px
+
+Do not exaggerate.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Engine
+
+GSAP
+
+Framer Motion
+
+Never use cheap CSS animations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Navbar animation
+
+60 FPS
+
+Never lag.
+
+Optimize everything.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Feeling
+
+The Navbar should feel like
+
+The dashboard of a luxury futuristic vehicle.
+
+Minimal.
+
+Powerful.
+
+Elegant.
+
+Timeless.
+
+Visitors should trust the brand within seconds.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Rule
+
+The Navbar must remain beautiful on
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Every interaction should feel handcrafted.
+
+Never make it feel like a template.

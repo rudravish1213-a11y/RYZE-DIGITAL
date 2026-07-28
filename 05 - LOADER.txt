@@ -1,0 +1,321 @@
+# 05 - LOADER
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The loader is not just a loading screen.
+
+It is the first emotional interaction between the visitor and RYZE Digital.
+
+The visitor should immediately feel
+
+Luxury
+
+Power
+
+Technology
+
+Confidence
+
+Curiosity
+
+The loader should create suspense before revealing the website.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Duration
+
+Total Duration
+
+5 to 6 Seconds
+
+Do NOT exceed 6 seconds.
+
+The animation must remain smooth.
+
+Maintain 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Background
+
+Background Color
+
+#000000
+
+No gradients.
+
+No image backgrounds.
+
+No textures.
+
+Pure Black.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Main Visual
+
+Use ONLY this image
+
+/public/images/loader-eagle-eyes.png
+
+Never generate another eye.
+
+Never replace this image.
+
+Never modify the design.
+
+Use this exact asset.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Layout
+
+Center Align Everything
+
+↓
+
+Eagle Eyes
+
+↓
+
+RYZE DIGITAL
+
+↓
+
+Loading Percentage
+
+Everything perfectly aligned vertically.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Brand Name
+
+Text
+
+RYZE DIGITAL
+
+Font Weight
+
+700
+
+Letter Spacing
+
+Large
+
+Color
+
+#F5F5F5
+
+Keep it elegant.
+
+No glow.
+
+No outline.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Loading Percentage
+
+Show
+
+0%
+
+↓
+
+20%
+
+↓
+
+40%
+
+↓
+
+60%
+
+↓
+
+80%
+
+↓
+
+100%
+
+Animate smoothly.
+
+The percentage should update naturally.
+
+Do not jump.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Eagle Eyes Animation
+
+The eyes remain still.
+
+Only the blue glow should softly pulse.
+
+Around 40%
+
+The eyes perform a natural blink.
+
+Blink Duration
+
+Approximately 200ms
+
+The blink must feel realistic.
+
+Do not stretch the image.
+
+Use masking or clipping if needed.
+
+At 80%
+
+Increase the glow slightly.
+
+At 100%
+
+One final soft blue pulse.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Glow
+
+Glow Color
+
+Thunder Blue
+
+#2563EB
+
+Glow should remain subtle.
+
+Never overpower the image.
+
+The glow should slowly breathe.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Transition
+
+After reaching 100%
+
+The loading percentage fades away.
+
+Then
+
+RYZE DIGITAL fades away.
+
+Then
+
+Eyes slowly disappear.
+
+Background stays black for approximately
+
+0.2 seconds
+
+Then
+
+Hero Section reveals.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Reveal
+
+Do NOT instantly show the Hero.
+
+Reveal it cinematically.
+
+Sequence
+
+Black
+
+↓
+
+Blue Light Sweep
+
+↓
+
+Hero Fade
+
+↓
+
+Hero Content
+
+↓
+
+Interactive Elements
+
+Everything should feel premium.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Engine
+
+Use GSAP.
+
+Never use CSS keyframes for the main loader sequence.
+
+GSAP Timeline should control
+
+Glow
+
+Blink
+
+Percentage
+
+Fade
+
+Transition
+
+Hero Reveal
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Sound Ready
+
+Do not autoplay audio.
+
+However,
+
+keep the loader architecture ready so subtle sound effects can be added in the future without changing the code structure.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+The loader should remain extremely lightweight.
+
+Only one image.
+
+Everything else should be animated using code.
+
+Maintain smooth performance.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Feeling
+
+The visitor should feel like
+
+Something powerful is about to appear.
+
+The loader must not feel like a loading screen.
+
+It must feel like the opening scene of a premium cinematic experience.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Requirement
+
+When the loader finishes,
+
+the Hero section should feel earned,
+
+not simply displayed.
+
+The transition between Loader and Hero should be one continuous experience.

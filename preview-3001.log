@@ -1,0 +1,23 @@
+
+> ryze-digital@1.0.0 dev
+> next dev -p 3001
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.1.106:3001
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.9s (654 modules)
+ GET / 200 in 4105ms
+ GET / 200 in 7683ms
+ ○ Compiling /icon.svg ...
+ ✓ Compiled /icon.svg in 3.1s (403 modules)
+ GET /icon.svg 200 in 3345ms
+ GET / 200 in 796ms
+ GET /icon.svg 200 in 24ms
+ GET / 200 in 1969ms
+ GET / 200 in 645ms
+ GET / 200 in 398ms
+ GET / 200 in 390ms

@@ -1,0 +1,273 @@
+# 08 - ABOUT
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Objective
+
+The About section should build trust.
+
+Visitors should understand who RYZE Digital is, what it believes in, and why it is different from ordinary agencies.
+
+This section should feel personal, premium and inspiring.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Heading
+
+WHO WE ARE
+
+Large premium typography.
+
+Minimal.
+
+Elegant.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Main Headline
+
+We Build Brands
+That Rise Beyond
+Ordinary.
+
+Large typography.
+
+White.
+
+Bold.
+
+Maximum readability.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Description
+
+RYZE Digital creates premium digital experiences that combine beautiful design, modern technology and intelligent automation.
+
+Our mission is simple:
+
+Help ambitious businesses grow through world-class websites, AI automation and unforgettable digital experiences.
+
+Keep the copy concise.
+
+Maximum 5–6 lines.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Philosophy Cards
+
+Create four premium glass cards.
+
+Card 01
+
+Innovation
+
+We embrace modern technology to build future-ready digital experiences.
+
+Card 02
+
+Creativity
+
+Every project is designed with originality and attention to detail.
+
+Card 03
+
+Performance
+
+Fast, optimized and scalable solutions without compromising quality.
+
+Card 04
+
+Trust
+
+Long-term partnerships built through transparency and reliable delivery.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Why Choose RYZE
+
+Display four highlights.
+
+• Premium UI/UX Design
+
+• AI Automation Solutions
+
+• Website Development
+
+• Website Redesign
+
+Each item should animate into view while scrolling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animated Statistics
+
+Display animated counters.
+
+50+
+
+Projects Completed
+
+25+
+
+Happy Clients
+
+100%
+
+Custom Design
+
+24/7
+
+Support
+
+Animate numbers using GSAP.
+
+Start animation only when the section enters the viewport.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Timeline
+
+Show a minimal horizontal timeline.
+
+Discover
+
+↓
+
+Design
+
+↓
+
+Develop
+
+↓
+
+Launch
+
+↓
+
+Grow
+
+Each step reveals smoothly as the user scrolls.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Visual Style
+
+Dark premium background.
+
+Soft blue lighting.
+
+Minimal particles.
+
+Glass cards.
+
+Rounded corners.
+
+Thin borders.
+
+Large spacing.
+
+Never clutter the layout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Cards should tilt subtly.
+
+Maximum movement
+
+5 degrees.
+
+Very smooth.
+
+Premium feeling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Scroll Animation
+
+Use GSAP.
+
+Fade
+
+↓
+
+Translate Up
+
+↓
+
+Scale
+
+↓
+
+Glow
+
+Each element appears with a slight delay.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Contact CTA
+
+At the bottom of this section display
+
+Ready to build something extraordinary?
+
+Primary Button
+
+Let's Talk
+
+Click
+
+Scroll to Contact Section.
+
+Secondary Information
+
+📞 +91 8808261644
+
+Click-to-call
+
+tel:+918808261644
+
+WhatsApp Shortcut
+
+https://wa.me/918808261644
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Accessibility
+
+Semantic HTML.
+
+Keyboard navigation.
+
+ARIA labels.
+
+Visible focus states.
+
+High contrast.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Performance
+
+Lazy load animations.
+
+Pause animations when not visible.
+
+Maintain approximately 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Emotion
+
+The visitor should leave this section thinking:
+
+"This is a premium agency that genuinely cares about quality, performance and long-term growth."
+
+Trust should increase before the visitor reaches the Services section.

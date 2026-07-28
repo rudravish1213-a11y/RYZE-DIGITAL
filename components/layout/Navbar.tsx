@@ -1,0 +1,6 @@
+"use client";
+import { Menu, X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { NAVIGATION } from "@/constants/site";
+import { BrandMark } from "@/components/common/BrandMark";
+export function Navbar() { const [open, setOpen] = useState(false); const [compact, setCompact] = useState(false); useEffect(()=>{const handler=()=>setCompact(scrollY>30); addEventListener("scroll",handler); return()=>removeEventListener("scroll",handler)},[]); const go=(item:string)=>{ setOpen(false); document.getElementById(item.toLowerCase())?.scrollIntoView({behavior:"smooth"}); }; return <><nav className={`navbar ${compact?"navbar-compact":""}`} aria-label="Main navigation"><button onClick={()=>go("Home")} className="brand"><BrandMark/><span>RYZE <i>Digital</i></span></button><div className="nav-links">{NAVIGATION.map(item=><button key={item} onClick={()=>go(item)}>{item}</button>)} </div><button className="talk-button" onClick={()=>go("Contact")}>LET&apos;S TALK</button><button className="menu-button" aria-label="Open navigation" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></nav>{open&&<div className="mobile-menu">{NAVIGATION.map(item=><button key={item} onClick={()=>go(item)}>{item}</button>)}<a href="tel:+918808261644">+91 8808261644</a></div>}</>; }

@@ -1,0 +1,515 @@
+# 03 - DESIGN SYSTEM
+
+Project
+
+RYZE Digital
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Design Philosophy
+
+The website should feel timeless.
+
+Do not follow temporary design trends.
+
+Create a premium experience that still looks modern years from now.
+
+Every pixel should have a purpose.
+
+Every animation should support the design.
+
+Every section should breathe.
+
+Never over design.
+
+Less is more.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Visual Identity
+
+The design language should communicate
+
+Luxury
+
+Technology
+
+Precision
+
+Confidence
+
+Innovation
+
+Minimalism
+
+The website must never feel
+
+Gaming
+
+Esports
+
+Crypto
+
+NFT
+
+Template
+
+SaaS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Color Palette
+
+Use ONLY these colors.
+
+Primary Background
+
+#000000
+
+Secondary Surface
+
+#0A0A0A
+
+Primary Text
+
+#F5F5F5
+
+Accent
+
+Thunder Blue
+
+#2563EB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Color Distribution
+
+Background
+
+Approximately 90%
+
+White Typography
+
+Approximately 8%
+
+Thunder Blue
+
+Maximum 2%
+
+Blue must always attract attention.
+
+Never overuse blue.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Background System
+
+Do NOT use image backgrounds.
+
+Create everything procedurally.
+
+Use
+
+Soft radial gradients
+
+Procedural lighting
+
+Very subtle noise
+
+Tiny particles
+
+Soft depth
+
+Mouse reactive lighting
+
+Very subtle volumetric atmosphere
+
+Never make the background feel busy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Typography
+
+Typography is one of the strongest design elements.
+
+Use extremely large headlines.
+
+Example
+
+100px
+
+120px
+
+160px
+
+depending on screen size.
+
+Body text
+
+Minimal.
+
+Maximum readability.
+
+Large spacing.
+
+Short paragraphs.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Layout
+
+Every section should have breathing space.
+
+Never place content too close together.
+
+Large margins.
+
+Large padding.
+
+Premium spacing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Grid System
+
+Use a professional responsive grid.
+
+Desktop
+
+12 Columns
+
+Tablet
+
+8 Columns
+
+Mobile
+
+4 Columns
+
+Everything should align perfectly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Section Spacing
+
+Every section should feel independent.
+
+Recommended spacing
+
+Top
+
+160px
+
+Bottom
+
+160px
+
+Never stack sections tightly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Glass System
+
+Use premium glass only where necessary.
+
+Glass should have
+
+Soft Blur
+
+Minimal transparency
+
+Thin border
+
+Very soft reflection
+
+Never overuse glass.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Border Radius
+
+Use smooth modern radius.
+
+Small Elements
+
+12px
+
+Cards
+
+20px
+
+Buttons
+
+999px
+
+Navbar
+
+999px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Shadows
+
+Never use hard shadows.
+
+Use
+
+Soft
+
+Large
+
+Blurred
+
+Natural
+
+Luxury.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Glow System
+
+Thunder Blue glow should always remain subtle.
+
+Glow appears only on
+
+Buttons
+
+Loader
+
+Hero Eye
+
+Cursor
+
+WhatsApp Button
+
+Interactive elements
+
+Never glow entire sections.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Buttons
+
+Buttons should feel expensive.
+
+Rounded.
+
+Large.
+
+Minimal.
+
+Magnetic hover.
+
+Smooth scaling.
+
+Blue glow on hover only.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Mouse Interaction
+
+Mouse movement should affect
+
+Hero
+
+Buttons
+
+Cards
+
+Images
+
+Lighting
+
+Cursor
+
+Movement must remain subtle.
+
+Never exaggerate.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Motion Language
+
+All animations should follow one philosophy.
+
+Slow
+
+Elegant
+
+Premium
+
+Confident
+
+Never bouncy.
+
+Never playful.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Animation Timing
+
+Fast Interaction
+
+0.2s
+
+Normal
+
+0.4s
+
+Section Reveal
+
+0.8s
+
+Hero Reveal
+
+1.2s
+
+Page Transition
+
+1.5s
+
+Loader
+
+5–6 Seconds
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Visual Hierarchy
+
+The visitor should always know where to look.
+
+Priority
+
+1
+
+Hero Heading
+
+Priority
+
+2
+
+CTA
+
+Priority
+
+3
+
+Hero Eagle
+
+Priority
+
+4
+
+Navigation
+
+Everything else should support these.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hero Composition
+
+Left
+
+Massive Typography
+
+Small Description
+
+Premium CTA
+
+Right
+
+Half Eagle Face
+
+Blue Eye
+
+Interactive Movement
+
+Never center the eagle.
+
+Keep it emerging from the right side.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Navbar Design
+
+Floating.
+
+Glass.
+
+Rounded.
+
+Minimal.
+
+Premium.
+
+Shrink on scroll.
+
+Always remain visible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## WhatsApp Button
+
+Bottom Right.
+
+Floating.
+
+Circular.
+
+Inside
+
+Minimal Eagle Icon.
+
+Thunder Blue outline.
+
+Hover Glow.
+
+Click opens WhatsApp.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Cursor
+
+Replace system cursor.
+
+Create custom Eagle Wing cursor.
+
+Very small.
+
+Very smooth.
+
+Follow mouse naturally.
+
+Hover interactions should feel luxurious.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Scroll Experience
+
+Scrolling should feel like moving through one continuous luxury experience.
+
+No sudden jumps.
+
+No broken animations.
+
+No lag.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Final Rule
+
+Whenever there is a design decision,
+
+Always choose
+
+Cleaner
+
+Simpler
+
+More Elegant
+
+More Premium
+
+Never choose complexity over quality.
+
+The user should remember the feeling of the website long after leaving it.
